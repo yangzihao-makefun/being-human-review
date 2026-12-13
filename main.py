@@ -4,6 +4,8 @@ import os
 # and punishing upkeep. Sleep, snacks, validation, every day,
 # and a tutorial that skips the tax chapter entirely.
 # Revision: sleep, snacks and validation, listed daily.
+# No respawn, no patch notes, and the graphics keep ageing.
+# Still the only game in town, so three stars it is.
 LINE = (
     "\u2605\u2605\u2605\u2606\u2606 Beautiful graphics, brutal maintenance \u2014 needs "
     "sleep, snacks and validation daily, and the tutorial never "
